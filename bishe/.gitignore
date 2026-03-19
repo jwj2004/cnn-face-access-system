@@ -1,0 +1,58 @@
+# ==================== 后端（Django）相关 ====================
+# Python编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境（绝对不上传，每个人本地环境不同）
+backend/.venv/
+venv/
+env/
+ENV/
+
+# Django敏感配置/本地配置（含API Key、模型路径等）
+backend/backend/.env
+backend/backend/settings_local.py
+backend/backend/.env.local
+
+# 本地模型文件（体积大，不上传）
+backend/models/
+
+# 媒体文件（人脸图片，不上传）
+backend/media/
+
+# 日志文件
+*.log
+logs/
+
+# ==================== 前端（Vue+Vite）相关 ====================
+# Node依赖（体积大，通过package.json安装即可）
+frontend/node_modules/
+
+# 前端构建产物
+frontend/dist/
+frontend/build/
+
+# 前端环境变量（含后端接口地址等）
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.production.local
+
+# Vite缓存
+frontend/.vite/
+
+# ==================== 通用/编辑器相关 ====================
+# IDE配置文件（如PyCharm、VSCode）
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统临时文件
+.DS_Store
+Thumbs.db
+
+# 压缩包
+*.zip
+*.tar.gz-

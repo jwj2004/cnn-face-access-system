@@ -1,0 +1,28 @@
+# 基础Django框架
+django==5.0.4
+djangorestframework==3.15.1
+djangorestframework-simplejwt==5.3.1
+django-cors-headers==4.4.0
+
+# 图像处理（人脸相关）
+Pillow==10.3.0
+numpy==1.26.4
+
+# 深度学习（人脸验证/本地大模型）
+torch==2.2.2
+torchvision==0.17.2
+
+# ✅ 新增：语音播报核心依赖
+pyttsx3==2.90
+
+# ✅ 新增：智能客服 - 百度API方案（轻量，推荐初期使用）
+requests==2.31.0
+
+# ✅ 新增：智能客服 - 本地大模型方案（离线，需高配硬件）
+#transformers==4.39.3
+#accelerate==0.29.3
+#sentencepiece==0.1.99
+#                                                                                      ‘bitsandbytes==0.43.1
+
+# ✅ 可选：Linux系统语音依赖（若部署在Linux/工控机）
+# espeak==1.48.04  # 需通过apt安装：sudo apt-get install espeak
